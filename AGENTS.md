@@ -41,3 +41,8 @@
 ### Visibility
 
 13. gh-dash hides issues labeled `status::*` and `gas-city`, so label hygiene decides what humans see. A missed or wrong label changes what humans see.
+
+## Issue claims
+
+Before starting work on an issue, follow
+https://github.com/elviskahoro/oss-hq/blob/main/AGENT-LABELS.md
